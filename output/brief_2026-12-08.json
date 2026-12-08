@@ -1,5 +1,5 @@
 {
-  "id": "20261208T005005Z",
+  "id": "20261208T223930Z",
   "date": "2026-12-08",
   "region": "Tennessee",
   "signal_environment": "Stable to mixed",
@@ -93,7 +93,7 @@
     }
   ],
   "platform": {
-    "generated_at": "2026-12-08T00:50:02.121451+00:00",
+    "generated_at": "2026-12-08T22:39:28.787590+00:00",
     "run_date": "2026-12-08",
     "geography": "Tennessee",
     "signal_environment": "Stable to mixed",
@@ -673,7 +673,7 @@
         "category": "Transportation / Travel",
         "index_name": "Transportation / Travel Index",
         "status": "Improving",
-        "composite_score": 1.0,
+        "composite_score": 0.512,
         "signal": "improving",
         "score": 0,
         "counts": {
@@ -691,15 +691,14 @@
             "geography": "United States",
             "frequency": "weekly",
             "units": "usd_per_gallon",
-            "latest_date": "2026-11-30",
-            "latest_value": 3.505,
-            "previous_value": 3.642,
-            "abs_change": -0.137,
-            "pct_change": -3.761669412410764,
+            "latest_date": "2026-12-07",
+            "latest_value": 3.464,
+            "previous_value": 3.505,
+            "abs_change": -0.040999999999999925,
+            "pct_change": -1.1697574893009965,
             "change_arrow": "v",
             "change_label": "decrease",
             "trend_dates": [
-              "2026-08-31",
               "2026-09-07",
               "2026-09-14",
               "2026-09-21",
@@ -712,10 +711,10 @@
               "2026-11-09",
               "2026-11-16",
               "2026-11-23",
-              "2026-11-30"
+              "2026-11-30",
+              "2026-12-07"
             ],
             "trend_values": [
-              4.071,
               4.157,
               4.319,
               4.478,
@@ -728,7 +727,8 @@
               3.995,
               3.805,
               3.642,
-              3.505
+              3.505,
+              3.464
             ],
             "status": "ok",
             "note": "",
@@ -742,7 +742,7 @@
             "signal_direction": "improving",
             "signal_strength": "stable",
             "signal_score": 0,
-            "normalized_signal": 1.0,
+            "normalized_signal": 0.5124999999999991,
             "reliability": "high"
           }
         ]
@@ -781,7 +781,7 @@
         "category": "Transportation / Travel",
         "index_name": "Transportation / Travel Index",
         "status": "Improving",
-        "composite_score": 1.0,
+        "composite_score": 0.512,
         "indicator_count": 1
       }
     ],
@@ -1251,15 +1251,14 @@
         "geography": "United States",
         "frequency": "weekly",
         "units": "usd_per_gallon",
-        "latest_date": "2026-11-30",
-        "latest_value": 3.505,
-        "previous_value": 3.642,
-        "abs_change": -0.137,
-        "pct_change": -3.761669412410764,
+        "latest_date": "2026-12-07",
+        "latest_value": 3.464,
+        "previous_value": 3.505,
+        "abs_change": -0.040999999999999925,
+        "pct_change": -1.1697574893009965,
         "change_arrow": "v",
         "change_label": "decrease",
         "trend_dates": [
-          "2026-08-31",
           "2026-09-07",
           "2026-09-14",
           "2026-09-21",
@@ -1272,10 +1271,10 @@
           "2026-11-09",
           "2026-11-16",
           "2026-11-23",
-          "2026-11-30"
+          "2026-11-30",
+          "2026-12-07"
         ],
         "trend_values": [
-          4.071,
           4.157,
           4.319,
           4.478,
@@ -1288,7 +1287,8 @@
           3.995,
           3.805,
           3.642,
-          3.505
+          3.505,
+          3.464
         ],
         "status": "ok",
         "note": "",
@@ -1302,7 +1302,7 @@
         "signal_direction": "improving",
         "signal_strength": "stable",
         "signal_score": 0,
-        "normalized_signal": 1.0,
+        "normalized_signal": 0.5124999999999991,
         "reliability": "high"
       },
       {
