@@ -256,3 +256,4 @@
 {"generated_at": "2026-12-06T19:31:17.138385+00:00", "date": "2026-12-06", "signal_environment": "Stable to mixed", "signal_score": 0, "alert_count": 0, "html": "docs/briefs/2026-12-06.html", "json": "output/brief_2026-12-06.json"}
 {"generated_at": "2026-12-08T00:50:05.885209+00:00", "date": "2026-12-08", "signal_environment": "Stable to mixed", "signal_score": 0, "alert_count": 0, "html": "docs/briefs/2026-12-08.html", "json": "output/brief_2026-12-08.json"}
 {"generated_at": "2026-12-08T22:39:30.975794+00:00", "date": "2026-12-08", "signal_environment": "Stable to mixed", "signal_score": 0, "alert_count": 0, "html": "docs/briefs/2026-12-08.html", "json": "output/brief_2026-12-08.json"}
+{"generated_at": "2026-12-10T01:47:15.547116+00:00", "date": "2026-12-10", "signal_environment": "Stable to mixed", "signal_score": 0, "alert_count": 0, "html": "docs/briefs/2026-12-10.html", "json": "output/brief_2026-12-10.json"}
