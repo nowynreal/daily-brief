@@ -1,10 +1,10 @@
 {
-  "id": "20261216T051618Z",
+  "id": "20261216T202658Z",
   "date": "2026-12-16",
   "region": "Tennessee",
   "signal_environment": "Stable to mixed",
   "signal_score": 0,
-  "brief_markdown": "# BERC Daily Briefer | December 16, 2026\nPrepared by Semih Yucekan\n\n## Executive Summary\n- Region: Tennessee\n- Audience: Faculty-style morning read\n- Signal environment: Stable to mixed\n- Indicators collected successfully: 6\n- Indicators failed or missing: 0\n\n## Indicator Snapshot\n- US Unemployment Rate (UNRATE): latest 4.00% on 2026-11-01; previous 4.10%; change -0.10%; pct change -2.44%\n- US Initial Jobless Claims (ICSA): latest 193,000 on 2026-12-05; previous 181,000; change 12,000; pct change 6.63%\n- Tennessee Unemployment Rate (TNUR): latest 3.40% on 2026-10-01; previous 3.40%; change 0.00%; pct change 0.00%\n- Tennessee Nonfarm Employment (TNNA): latest 3,389.2 thousand on 2026-10-01; previous 3,390.8 thousand; change -1.6 thousand; pct change -0.05%\n- US CPI (CPIAUCSL): latest 337.20 on 2026-11-01; previous 337.48; change -0.28; pct change -0.08%\n- 30Y Mortgage Rate (MORTGAGE30US): latest 7.23% on 2026-12-10; previous 7.21%; change 0.02%; pct change 0.28%\n\n## Warning Flags\n- [STABLE] No major warning flags triggered.\n\n## Caveats\n- This edition uses deterministic, rule-based summarization.\n\n## Platform Highlights\n- Expanded signal environment: Stable to mixed\n- Expanded signal score: 1\n- Indicator directions: 3 improving, 4 worsening, 1 stable, 2 unknown\n\n## Roadmap Status\n- unclassified: 10 active, 0 inactive, 10 total\n\n## Category Snapshot\n- Labor Market: signal=weakening; improving=0, worsening=2, stable=1, unknown=1\n- Consumer Activity: signal=improving; improving=2, worsening=0, stable=0, unknown=1\n- Business Activity: signal=weakening; improving=0, worsening=1, stable=0, unknown=0\n- Housing Market: signal=stable; improving=0, worsening=1, stable=0, unknown=0\n- Transportation / Travel: signal=improving; improving=1, worsening=0, stable=0, unknown=0\n\n## Source Methods\n- fred_api: 8 indicator(s)\n- google_trends_api: 1 indicator(s)\n- job_postings_aggregate: 1 indicator(s)",
+  "brief_markdown": "# BERC Daily Briefer | December 16, 2026\nPrepared by Semih Yucekan\n\n## Executive Summary\n- Region: Tennessee\n- Audience: Faculty-style morning read\n- Signal environment: Stable to mixed\n- Indicators collected successfully: 6\n- Indicators failed or missing: 0\n\n## Indicator Snapshot\n- US Unemployment Rate (UNRATE): latest 4.00% on 2026-11-01; previous 4.10%; change -0.10%; pct change -2.44%\n- US Initial Jobless Claims (ICSA): latest 193,000 on 2026-12-05; previous 181,000; change 12,000; pct change 6.63%\n- Tennessee Unemployment Rate (TNUR): latest 3.40% on 2026-10-01; previous 3.40%; change 0.00%; pct change 0.00%\n- Tennessee Nonfarm Employment (TNNA): latest 3,389.2 thousand on 2026-10-01; previous 3,390.8 thousand; change -1.6 thousand; pct change -0.05%\n- US CPI (CPIAUCSL): latest 337.20 on 2026-11-01; previous 337.48; change -0.28; pct change -0.08%\n- 30Y Mortgage Rate (MORTGAGE30US): latest 7.23% on 2026-12-10; previous 7.21%; change 0.02%; pct change 0.28%\n\n## Warning Flags\n- [STABLE] No major warning flags triggered.\n\n## Caveats\n- This edition uses deterministic, rule-based summarization.\n\n## Platform Highlights\n- Expanded signal environment: Stable to mixed\n- Expanded signal score: 1\n- Indicator directions: 2 improving, 5 worsening, 1 stable, 2 unknown\n\n## Roadmap Status\n- unclassified: 10 active, 0 inactive, 10 total\n\n## Category Snapshot\n- Labor Market: signal=weakening; improving=0, worsening=2, stable=1, unknown=1\n- Consumer Activity: signal=stable; improving=1, worsening=1, stable=0, unknown=1\n- Business Activity: signal=stable; improving=0, worsening=1, stable=0, unknown=0\n- Housing Market: signal=stable; improving=0, worsening=1, stable=0, unknown=0\n- Transportation / Travel: signal=improving; improving=1, worsening=0, stable=0, unknown=0\n\n## Source Methods\n- fred_api: 8 indicator(s)\n- google_trends_api: 1 indicator(s)\n- job_postings_aggregate: 1 indicator(s)",
   "snapshots": [
     {
       "name": "US Unemployment Rate",
@@ -93,14 +93,14 @@
     }
   ],
   "platform": {
-    "generated_at": "2026-12-16T05:16:14.778815+00:00",
+    "generated_at": "2026-12-16T20:26:55.524874+00:00",
     "run_date": "2026-12-16",
     "geography": "Tennessee",
     "signal_environment": "Stable to mixed",
     "signal_score": 1,
     "headline_counts": {
-      "improving": 3,
-      "worsening": 4,
+      "improving": 2,
+      "worsening": 5,
       "stable": 1,
       "unknown": 2
     },
@@ -346,13 +346,13 @@
       {
         "category": "Consumer Activity",
         "index_name": "Consumer Activity Index",
-        "status": "Improving",
-        "composite_score": 0.233,
-        "signal": "improving",
+        "status": "Stable",
+        "composite_score": 0.036,
+        "signal": "stable",
         "score": 0,
         "counts": {
-          "improving": 2,
-          "worsening": 0,
+          "improving": 1,
+          "worsening": 1,
           "stable": 0,
           "unknown": 1
         },
@@ -426,15 +426,14 @@
             "geography": "United States",
             "frequency": "monthly",
             "units": "million_usd",
-            "latest_date": "2026-10-01",
-            "latest_value": 655299.0,
-            "previous_value": 653943.0,
-            "abs_change": 1356.0,
-            "pct_change": 0.20735752198586116,
-            "change_arrow": "^",
-            "change_label": "increase",
+            "latest_date": "2026-11-01",
+            "latest_value": 654679.0,
+            "previous_value": 655392.0,
+            "abs_change": -713.0,
+            "pct_change": -0.10878985401103461,
+            "change_arrow": "v",
+            "change_label": "decrease",
             "trend_dates": [
-              "2025-09-01",
               "2025-10-01",
               "2025-11-01",
               "2025-12-01",
@@ -447,12 +446,12 @@
               "2026-07-01",
               "2026-08-01",
               "2026-09-01",
-              "2026-10-01"
+              "2026-10-01",
+              "2026-11-01"
             ],
             "trend_values": [
-              613777.0,
-              613622.0,
-              618029.0,
+              613603.0,
+              617464.0,
               619122.0,
               614871.0,
               620373.0,
@@ -462,8 +461,9 @@
               642793.0,
               639263.0,
               648652.0,
-              653943.0,
-              655299.0
+              653746.0,
+              655392.0,
+              654679.0
             ],
             "status": "ok",
             "note": "",
@@ -474,10 +474,10 @@
             "economic_signal": "higher_is_better",
             "interpretation": "Retail sales trends are a practical proxy for consumer demand.",
             "display_priority": 21,
-            "signal_direction": "improving",
+            "signal_direction": "worsening",
             "signal_strength": "stable",
             "signal_score": 0,
-            "normalized_signal": 0.2591969024823264,
+            "normalized_signal": -0.13598731751379325,
             "reliability": "high"
           },
           {
@@ -516,9 +516,9 @@
       {
         "category": "Business Activity",
         "index_name": "Business Activity Index",
-        "status": "Weakening",
-        "composite_score": -0.607,
-        "signal": "weakening",
+        "status": "Stable",
+        "composite_score": -0.174,
+        "signal": "stable",
         "score": 0,
         "counts": {
           "improving": 0,
@@ -535,15 +535,14 @@
             "geography": "United States",
             "frequency": "monthly",
             "units": "index",
-            "latest_date": "2026-10-01",
-            "latest_value": 102.2421,
-            "previous_value": 102.6785,
-            "abs_change": -0.4364000000000061,
-            "pct_change": -0.42501594783718705,
+            "latest_date": "2026-11-01",
+            "latest_value": 102.2902,
+            "previous_value": 102.4152,
+            "abs_change": -0.125,
+            "pct_change": -0.1220521953772487,
             "change_arrow": "v",
             "change_label": "decrease",
             "trend_dates": [
-              "2025-09-01",
               "2025-10-01",
               "2025-11-01",
               "2025-12-01",
@@ -556,10 +555,10 @@
               "2026-07-01",
               "2026-08-01",
               "2026-09-01",
-              "2026-10-01"
+              "2026-10-01",
+              "2026-11-01"
             ],
             "trend_values": [
-              100.9893,
               100.5732,
               100.4411,
               100.7055,
@@ -568,11 +567,12 @@
               101.1593,
               101.6393,
               101.7781,
-              101.9827,
-              102.2082,
-              102.0644,
-              102.6785,
-              102.2421
+              101.9524,
+              102.2517,
+              102.236,
+              102.8173,
+              102.4152,
+              102.2902
             ],
             "status": "ok",
             "note": "",
@@ -586,7 +586,7 @@
             "signal_direction": "worsening",
             "signal_strength": "stable",
             "signal_score": 0,
-            "normalized_signal": -0.6071656397674101,
+            "normalized_signal": -0.17436027911035532,
             "reliability": "high"
           }
         ]
@@ -759,15 +759,15 @@
       {
         "category": "Consumer Activity",
         "index_name": "Consumer Activity Index",
-        "status": "Improving",
-        "composite_score": 0.233,
+        "status": "Stable",
+        "composite_score": 0.036,
         "indicator_count": 3
       },
       {
         "category": "Business Activity",
         "index_name": "Business Activity Index",
-        "status": "Weakening",
-        "composite_score": -0.607,
+        "status": "Stable",
+        "composite_score": -0.174,
         "indicator_count": 1
       },
       {
@@ -1037,15 +1037,14 @@
         "geography": "United States",
         "frequency": "monthly",
         "units": "million_usd",
-        "latest_date": "2026-10-01",
-        "latest_value": 655299.0,
-        "previous_value": 653943.0,
-        "abs_change": 1356.0,
-        "pct_change": 0.20735752198586116,
-        "change_arrow": "^",
-        "change_label": "increase",
+        "latest_date": "2026-11-01",
+        "latest_value": 654679.0,
+        "previous_value": 655392.0,
+        "abs_change": -713.0,
+        "pct_change": -0.10878985401103461,
+        "change_arrow": "v",
+        "change_label": "decrease",
         "trend_dates": [
-          "2025-09-01",
           "2025-10-01",
           "2025-11-01",
           "2025-12-01",
@@ -1058,12 +1057,12 @@
           "2026-07-01",
           "2026-08-01",
           "2026-09-01",
-          "2026-10-01"
+          "2026-10-01",
+          "2026-11-01"
         ],
         "trend_values": [
-          613777.0,
-          613622.0,
-          618029.0,
+          613603.0,
+          617464.0,
           619122.0,
           614871.0,
           620373.0,
@@ -1073,8 +1072,9 @@
           642793.0,
           639263.0,
           648652.0,
-          653943.0,
-          655299.0
+          653746.0,
+          655392.0,
+          654679.0
         ],
         "status": "ok",
         "note": "",
@@ -1085,10 +1085,10 @@
         "economic_signal": "higher_is_better",
         "interpretation": "Retail sales trends are a practical proxy for consumer demand.",
         "display_priority": 21,
-        "signal_direction": "improving",
+        "signal_direction": "worsening",
         "signal_strength": "stable",
         "signal_score": 0,
-        "normalized_signal": 0.2591969024823264,
+        "normalized_signal": -0.13598731751379325,
         "reliability": "high"
       },
       {
@@ -1129,15 +1129,14 @@
         "geography": "United States",
         "frequency": "monthly",
         "units": "index",
-        "latest_date": "2026-10-01",
-        "latest_value": 102.2421,
-        "previous_value": 102.6785,
-        "abs_change": -0.4364000000000061,
-        "pct_change": -0.42501594783718705,
+        "latest_date": "2026-11-01",
+        "latest_value": 102.2902,
+        "previous_value": 102.4152,
+        "abs_change": -0.125,
+        "pct_change": -0.1220521953772487,
         "change_arrow": "v",
         "change_label": "decrease",
         "trend_dates": [
-          "2025-09-01",
           "2025-10-01",
           "2025-11-01",
           "2025-12-01",
@@ -1150,10 +1149,10 @@
           "2026-07-01",
           "2026-08-01",
           "2026-09-01",
-          "2026-10-01"
+          "2026-10-01",
+          "2026-11-01"
         ],
         "trend_values": [
-          100.9893,
           100.5732,
           100.4411,
           100.7055,
@@ -1162,11 +1161,12 @@
           101.1593,
           101.6393,
           101.7781,
-          101.9827,
-          102.2082,
-          102.0644,
-          102.6785,
-          102.2421
+          101.9524,
+          102.2517,
+          102.236,
+          102.8173,
+          102.4152,
+          102.2902
         ],
         "status": "ok",
         "note": "",
@@ -1180,7 +1180,7 @@
         "signal_direction": "worsening",
         "signal_strength": "stable",
         "signal_score": 0,
-        "normalized_signal": -0.6071656397674101,
+        "normalized_signal": -0.17436027911035532,
         "reliability": "high"
       },
       {
